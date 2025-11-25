@@ -1,0 +1,22 @@
+.section {
+  align-content: center;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4rem;
+  margin-top: 2rem;
+}
+.platformBtn {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+@media screen and (min-width: 992px) {
+  .platformBtn {
+    justify-content: flex-start;
+    margin-bottom: 0;
+  }
+}

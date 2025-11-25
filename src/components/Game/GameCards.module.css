@@ -1,0 +1,32 @@
+.eachCard {
+    background-color: var(--light--brand--1);
+   
+    border-radius: 1rem;
+    overflow: hidden;
+    /* padding-left: 1rem; */
+    transition: transform .2s ease-in;
+    cursor: pointer;
+}
+.imgContainer  {
+    width: 100%;
+    height: 0;
+    padding-top:calc(100% * (3/4));
+    position: relative;
+}
+.eachCard img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    display: block;
+    top: 0;
+}
+.eachCard:hover {
+    transform: scale(1.01);
+}
+@media screen and (min-width:992px) {
+    .eachCard:hover {
+        transform: scale(1.03);
+    }
+}
+

@@ -1,0 +1,50 @@
+.aside {
+  display: none;
+  padding-left: 0.7rem;
+  position: relative;
+  transition: all 0.15s;
+}
+.aside h1 {
+  text-align: left;
+}
+
+.listBtn p {
+  font-size: large;
+}
+/* ////////conditional classes */
+.modal {
+  display: block;
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  background-color: var(--dark--brand--low);
+  z-index: 9999999;
+  overflow-y: scroll;
+  left: 0;
+  padding: 0 1rem;
+  backdrop-filter: blur(0.1rem);
+  overflow-y: scroll;
+}
+
+.modal h1 {
+  font-size: 3rem !important;
+}
+.modal ul {
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  column-gap: 2rem;
+  display: grid;
+}
+.modal ul li {
+  margin: 0.2rem 0;
+}
+
+/* //////////////// */
+
+
+
+@media screen and (min-width: 992px) {
+  .aside {
+    display: block;
+  }
+}

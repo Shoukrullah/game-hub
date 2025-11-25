@@ -1,0 +1,12 @@
+.container {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    row-gap: 4rem;
+}
+.container dt {
+    color: var(--dark--brand--3);
+    font-weight:600 ;
+    margin-bottom: .5rem;
+}
+

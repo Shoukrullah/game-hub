@@ -1,0 +1,13 @@
+
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+@media screen and (max-width: 992px ) {
+    .navBar {
+        margin-bottom: 2rem;
+    }
+}

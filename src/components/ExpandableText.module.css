@@ -1,0 +1,25 @@
+.container {
+  line-height: 1.6;
+  margin-top: .5rem;
+  line-height: 1.6;
+  font-family: Inter-thin;
+}
+.container button {
+  display: inline-block;
+  margin-left: 0.5rem;
+  background-color: var(--dark--brand--1);
+  border: none;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.4rem;
+  color: var(--white--brand--1);
+  cursor: pointer;
+}
+.container button:hover {
+  opacity: 0.9;
+}
+@media screen and (min-width: 768px) {
+  .container{
+  margin-top: .8rem;
+  line-height: 1.5;
+  }
+}

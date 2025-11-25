@@ -1,0 +1,9 @@
+.score {
+    font-size:1.4rem ;
+    font-family: inherit;
+    color:var(--white--brand--1);
+    padding: .1rem .6rem;
+    border-radius: .4rem;
+    display: inline-block;
+
+}

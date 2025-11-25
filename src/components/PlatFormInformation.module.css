@@ -1,0 +1,24 @@
+.information {
+    padding: 1rem;
+    }
+    .information li {
+        color: var(--white--brand--3);
+    }
+    .information h4 {
+        font-size: larger;
+        /* font-weight: 600; */
+    }
+    .containerIcon {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: .5rem 0;
+    }
+    .icons {
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+    }
+    .icons svg {
+        color: var(--white--brand--1);
+    }

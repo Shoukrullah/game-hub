@@ -1,0 +1,28 @@
+.container {
+  position: relative;
+}
+.container span svg {
+  display: block;
+  color: rgb(40, 194, 130);
+}
+.btn {
+  display: flex;
+  font-family: inherit;
+  gap: 2rem;
+  height: 100%;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--dark--brand--3);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--white--brand--1);
+  color: var(--white--brand--2);
+  font-size: 1.4rem;
+}
+.ul {
+  position: absolute;
+  margin-top: 0.4rem;
+  background-color: rgba(211, 211, 211, 0.185);
+  width: 40%;
+  border-radius: 0.5rem;
+}

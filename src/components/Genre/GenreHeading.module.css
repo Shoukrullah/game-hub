@@ -1,0 +1,22 @@
+.GenreHeading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.GenreHeading button {
+    display: inline-block;
+    background-color: transparent;
+    font-size: larger;
+    border: 0;
+    padding: .5rem;
+    border-radius: 2rem;
+    color: var(--white--brand--2);
+    position: relative;
+    top: .4rem;
+    margin-right: 1rem;
+    cursor: pointer;
+    position: relative;
+}
+.GenreHeading button:hover {
+    color: var(--white--brand--1);
+}

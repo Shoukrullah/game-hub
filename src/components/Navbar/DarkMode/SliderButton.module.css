@@ -1,0 +1,46 @@
+.container {
+    background-color:var(--dark--brand--1) ;
+    height: 2rem;
+    width: 5rem;
+    border-radius: 1rem;
+    cursor: pointer;
+  }
+  .darkModeContainer {
+    position: relative;
+  }
+  .buttonContainer {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .btn {
+    cursor: inherit;
+    background-color: var(--dark--brand--2) ;
+    border: 0;
+    height: 2rem;
+    width: 2rem;
+    border-radius: 100%;
+    transition:  transform .1s linear;
+    transform: scale(.8);
+  }
+  .btnDark {
+    background-color:var(--dark--brand--3) ;
+  }
+  .svgLight {
+    position: absolute;
+    top: .2rem;
+    left: .2rem;
+  }
+  .svgNight {
+    position: absolute;
+    top: .2rem;
+    right: .2rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    transform: rotate(180deg);
+    color: var(--white--brand--1);
+  }
+  @media screen and (min-width: 768px) {
+    
+  }
+  

@@ -1,0 +1,34 @@
+.NetWorkError {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.NetWorkError p:first-of-type {
+    font-size: x-large;
+}
+.NetWorkError p:last-of-type {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.NetWorkError svg {
+    font-size: 3rem;
+    color: var(--error--brand--1);
+}
+
+@media screen and (min-width: 768px) {
+    .NetWorkError p:first-of-type {
+        font-size: large;
+    }
+    .NetWorkError svg {
+        font-size: 2rem;
+        font-weight: bold;
+    }
+}
+
+
